@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Todo App</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>My Todo</h1>
+
+        <div class="top-bar">
+            <input type="text" id="taskInput" placeholder="What needs to be done?">
+            <input type="date" id="dueDate">
+            <select id="priority">
+                <option value="low">🟢 Low</option>
+                <option value="medium">🟡 Medium</option>
+                <option value="high">🔴 High</option>
+            </select>
+            <button class="add-btn" onclick="addTask()">+</button>
+        </div>
+
+        <input type="text" id="search" placeholder="🔍 Search tasks...">
+
+        <div class="filters">
+            <button onclick="setFilter('all')">All</button>
+            <button onclick="setFilter('active')">Active</button>
+            <button onclick="setFilter('completed')">Done</button>
+            <button id ="themeToggle" onclick="toggleDarkMode()">🌙</button>
+        </div>
+
+        <p id="taskCount">0 tasks left</p>
+        <ul id="taskList"></ul>
+    </div>
+
+    <div id="toast"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

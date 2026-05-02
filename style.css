@@ -1,0 +1,181 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Container */
+.container {
+    width: 95%;
+    max-width: 700px;
+    padding: 25px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 10px 40px rgba(0,0,0,0.4);
+    color: white;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Top Bar */
+.top-bar {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.top-bar input,
+.top-bar select {
+    flex: 1;
+    padding: 12px;
+    border-radius: 12px;
+    border: none;
+    background: rgba(255,255,255,0.15);
+    color: white;
+}
+
+.top-bar input::placeholder {
+    color: #ddd;
+}
+
+.top-bar select option {
+    background: #1f1c2c;
+    color: #fff;
+}
+
+/* Add Button */
+.add-btn {
+    padding: 12px 16px;
+    border-radius: 12px;
+    border: none;
+    background: linear-gradient(45deg, #00c9ff, #92fe9d);
+    cursor: pointer;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.add-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 15px #00c9ff;
+}
+
+/* Search */
+#search {
+    width: 100%;
+    margin: 15px 0;
+    padding: 12px;
+    border-radius: 12px;
+    border: none;
+}
+
+/* Filters */
+.filters {
+    display: flex;
+    gap: 8px;
+}
+
+.filters button {
+    flex: 1;
+    padding: 10px;
+    border-radius: 12px;
+    border: none;
+    background: rgba(255,255,255,0.1);
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.filters button:hover {
+    background: white;
+    color: black;
+}
+
+/* Task List */
+ul {
+    list-style: none;
+}
+
+/* Task Card */
+li {
+    margin: 12px 0;
+    padding: 15px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255,255,255,0.1);
+    transition: 0.3s;
+}
+
+li:hover {
+    transform: translateY(-3px);
+}
+
+/* Badge */
+.badge {
+    padding: 4px 8px;
+    border-radius: 8px;
+    font-size: 12px;
+    margin-left: 10px;
+}
+
+.low { background: #00c851; }
+.medium { background: #ff9800; }
+.high { background: #ff4444; }
+
+.completed {
+    text-decoration: line-through;
+    opacity: 0.5;
+}
+
+/* Buttons */
+.icon-btn {
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+    margin-left: 8px;
+    font-size: 16px;
+    transition: 0.2s;
+}
+
+.icon-btn:hover {
+    transform: scale(1.2);
+}
+
+/* Toast */
+#toast {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: linear-gradient(45deg, #00c9ff, #92fe9d);
+    color: black;
+    padding: 12px 20px;
+    border-radius: 10px;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: 0.4s;
+}
+
+#toast.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Dark Mode */
+.dark {
+    background: #0f0f0f;
+}
